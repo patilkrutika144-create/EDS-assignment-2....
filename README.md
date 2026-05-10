@@ -51,4 +51,5 @@ https://drive.google.com/file/d/1MPX5hB-AMCdvTZ2SkIzxRwIRj_5_bCkU/view?usp=drive
 <img width="1919" height="1035" alt="Screenshot 2026-05-09 225737" src="https://github.com/user-attachments/assets/45a1b3a5-2371-4cd0-a7da-983f68391dd7" />
 
 # 2.Theory completion
-<img width="1919" height="1100" alt="Screenshot 2026-05-09 225720" src="https://github.com/user-attachments/assets/0af3de1b-028d-4f46-8a92-9e32edf520f3" />
+<img width="1919" height="1076" alt="Screenshot 2026-05-10 121746" src="https://github.com/user-attachments/assets/0dc1e9a8-21b1-4dc7-b57b-fc24a6f978c5" />
+
